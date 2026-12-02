@@ -1,8 +1,8 @@
 # u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c
 
-![Bounty](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c.svg)
-![Rank](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/alfian-triadi/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/rank.svg)
-![Reward](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/alfian-triadi/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/reward.svg)
+[![make.fun · u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
+[![rank](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/alfian-triadi/makefun-late-again-one-line/rank.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
+[![reward](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/alfian-triadi/makefun-late-again-one-line/reward.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
 
 Entry for the [make.fun](https://make.fun/c/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c) bounty **"Late Again: Funniest One-Line Excuse"**.
 
