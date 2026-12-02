@@ -19,3 +19,15 @@ The program validates the line (1–159 characters, no newline, not only whitesp
 ---
 
 Built for [make.fun](https://make.fun/?ref=cx95kx62)
+
+## The line
+
+This excuse works because it stacks three small disasters into one morning.
+The lift does not merely stop — it traps you between floors with a stranger who treats the moment as a workshop.
+Nobody leaves until everyone has forgiven their father, so a ten-minute delay becomes a therapy session with a captive audience.
+The boss cannot argue with it, because disputing the story would mean disputing forgiveness itself.
+
+## How to run it yourself
+
+Run `node main.ts` and the script writes a single line into entry.txt, then reads it back to confirm nothing changed on the way.
+A good excuse should survive being retold, and this one is short enough to survive any retelling.
