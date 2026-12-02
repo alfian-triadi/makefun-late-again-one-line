@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Sorry I\u2019m late \u2014 my building\u2019s lift broke down between floors with a life coach, and we didn\u2019t leave until I\u2019d forgiven my father.";
+  "Sorry I\u2019m late \u2014 my building\u2019s lift broke down between floors with a life coach, and the doors only opened once I\u2019d forgiven my father.";
 
 // Validate: 1-159 characters, UTF-8, no newline, not only whitespace.
 if (LINE.length < 1 || LINE.length > 159) {
